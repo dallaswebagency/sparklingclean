@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commercial Cleaning Edmonton | Sparkling Clean Canada</title>
+<meta name="description" content="Sparkling Clean Canada offers professional, quality cleaning services to clients in Edmonton and surrounding area. Contact us now!">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#000;
+  --ink-2:#2b2d2a;
+  --amber:#FDB515;
+  --amber-deep:#D99400;
+  --leaf:#4FA800;
+  --leaf-deep:#3B7F00;
+  --paper:#fff;
+  --mist:#EEF1EC;
+  --line:#dfe3dc;
+  --display:"Bricolage Grotesque", "Arial Narrow", Arial, sans-serif;
+  --body:"Figtree", "Segoe UI", Helvetica, Arial, sans-serif;
+  --wrap:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink-2);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--leaf);outline-offset:3px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--display);color:var(--ink);font-weight:700;line-height:1.02;letter-spacing:-.02em;font-variation-settings:"wdth" 82}
+
+/* ---------- top bar ---------- */
+.topbar{background:var(--ink);color:#d9d9d9;font-size:14px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:42px;flex-wrap:wrap}
+.topbar .area{display:flex;align-items:center;gap:10px;color:#fff}
+.topbar .area svg{color:var(--amber)}
+.topbar ul{display:flex;gap:26px;list-style:none;flex-wrap:wrap}
+.topbar li{display:flex;align-items:center;gap:8px}
+.topbar li svg{color:var(--amber);flex:none}
+.topbar a:hover{color:var(--amber)}
+
+/* ---------- header ---------- */
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;height:92px}
+.brand img{height:64px;width:auto}
+nav.main{display:flex;align-items:center;gap:6px}
+nav.main > a, .dd > button{font:600 15.5px var(--body);color:var(--ink);padding:10px 14px;border-radius:30px;background:none;border:0;cursor:pointer;display:flex;align-items:center;gap:6px}
+nav.main > a:hover,.dd > button:hover{background:var(--mist)}
+nav.main > a.on{color:var(--leaf-deep)}
+.dd{position:relative}
+.dd .menu{position:absolute;top:calc(100% + 8px);left:-10px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:10px;width:280px;box-shadow:0 24px 50px -20px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s}
+.dd:hover .menu,.dd:focus-within .menu{opacity:1;visibility:visible;transform:none}
+.dd .menu a{display:block;padding:8px 12px;border-radius:10px;font-size:15px}
+.dd .menu a:hover{background:var(--mist);color:var(--leaf-deep)}
+.call-pill{display:flex;align-items:center;gap:12px;background:var(--amber);color:var(--ink);padding:8px 20px 8px 8px;border-radius:40px;font-weight:700;margin-left:12px;transition:background .2s}
+.call-pill:hover{background:#ffc94a}
+.call-pill .ic{width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--amber);display:grid;place-items:center}
+.burger{display:none;background:none;border:0;width:46px;height:46px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--ink);margin:7px 10px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:70px 0 0;overflow:hidden;background:
+  radial-gradient(1200px 500px at 85% 40%, #fff7e0 0%, rgba(255,247,224,0) 60%), var(--paper)}
+.hero-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:30px;align-items:center;min-height:600px}
+.hero .kicker{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--leaf-deep);background:#eef7e4;padding:7px 16px 7px 10px;border-radius:30px;font-size:14.5px;margin-bottom:26px}
+.hero .kicker i{width:22px;height:22px;border-radius:50%;background:var(--leaf);display:grid;place-items:center;color:#fff;font-style:normal}
+.hero h1{font-size:clamp(48px,6.6vw,96px);font-variation-settings:"wdth" 76;letter-spacing:-.035em;line-height:.93}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln span{display:block;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .ln:nth-child(2) span{animation-delay:.12s}
+.hero h1 .ln:nth-child(3) span{animation-delay:.24s}
+@keyframes rise{to{transform:none}}
+.hero .motto{font-family:var(--display);font-weight:300;font-size:clamp(24px,2.4vw,32px);color:var(--ink);margin:26px 0 14px;font-variation-settings:"wdth" 90;display:flex;align-items:center;gap:14px}
+.hero .motto::before{content:"";width:46px;height:3px;background:var(--amber);border-radius:3px}
+.hero p.lead{max-width:470px;color:#4b4e49;font-size:18px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:16px;padding:16px 28px;border-radius:40px;transition:transform .2s, background .2s, color .2s}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--leaf-deep)}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-amber{background:var(--amber);color:var(--ink)}
+.btn-amber:hover{background:#fff}
+
+/* orbit visual — echoes the logo swoosh */
+.orbit{position:relative;aspect-ratio:1/1;max-width:620px;justify-self:end;width:100%}
+.orbit .photo{position:absolute;inset:9% 6% 9% 6%;border-radius:50%;overflow:hidden;transform:rotate(-14deg);box-shadow:0 40px 80px -40px rgba(60,40,0,.55)}
+.orbit .photo img{width:100%;height:100%;object-fit:cover;transform:rotate(14deg) scale(1.28)}
+.orbit svg.ring{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ring .sweep{fill:none;stroke:var(--amber);stroke-width:16;stroke-linecap:round;stroke-dasharray:1500;stroke-dashoffset:1500;animation:draw 1.8s .5s cubic-bezier(.6,.1,.2,1) forwards}
+.ring .sweep2{fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:4 10;opacity:.35}
+@keyframes draw{to{stroke-dashoffset:0}}
+.star{position:absolute;width:76px;height:76px;top:2%;right:6%;color:var(--leaf);opacity:0;animation:pop .6s 2.1s forwards, twinkle 3.2s 2.7s ease-in-out infinite}
+@keyframes pop{from{opacity:0;transform:scale(.2) rotate(-40deg)}to{opacity:1;transform:none}}
+@keyframes twinkle{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(.78) rotate(45deg)}}
+.badge-25{position:absolute;left:0;bottom:12%;background:var(--ink);color:#fff;border-radius:22px;padding:18px 22px;display:flex;align-items:center;gap:14px;box-shadow:0 20px 40px -18px rgba(0,0,0,.5);opacity:0;animation:fadein .7s 1.9s forwards}
+.badge-25 b{font-family:var(--display);font-size:46px;line-height:1;color:var(--amber);font-variation-settings:"wdth" 75}
+.badge-25 span{font-size:14px;line-height:1.3;max-width:120px}
+@keyframes fadein{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* featured trio (from the original hero slider) */
+.trio{position:relative;z-index:2;margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.trio a{padding:30px 34px 36px;border-right:1px solid var(--line);display:grid;grid-template-columns:auto 1fr;gap:6px 18px;align-items:start;transition:background .25s}
+.trio a:last-child{border-right:0}
+.trio a:hover{background:var(--mist)}
+.trio .ico{grid-row:span 2;width:52px;height:52px;border-radius:16px;background:var(--amber);display:grid;place-items:center;color:var(--ink)}
+.trio h3{font-size:24px;font-variation-settings:"wdth" 85;display:flex;justify-content:space-between;gap:10px}
+.trio h3 .arr{transition:transform .25s;color:var(--leaf-deep)}
+.trio a:hover .arr{transform:translateX(5px)}
+.trio p{font-size:15.5px;color:#585b55;line-height:1.55}
+
+/* ---------- intro ---------- */
+.intro{background:var(--ink);color:#c9ccc6;padding:120px 0;position:relative;overflow:hidden}
+.intro::after{content:"";position:absolute;width:900px;height:320px;border:2px solid rgba(253,181,21,.22);border-radius:50%;right:-260px;top:-80px;transform:rotate(-14deg)}
+.intro-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center;position:relative;z-index:1}
+.years{position:relative;aspect-ratio:1.25/1;display:grid;place-items:center}
+.years svg{position:absolute;inset:0;width:100%;height:100%}
+.years .num{font-family:var(--display);font-weight:800;color:#fff;font-size:clamp(150px,17vw,250px);line-height:.8;letter-spacing:-.06em;font-variation-settings:"wdth" 75;position:relative}
+.years .num sup{color:var(--amber);font-size:.4em;vertical-align:top;position:relative;top:.15em;margin-left:.04em}
+.years .cap{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);white-space:nowrap;color:#fff;font-weight:600;font-size:15px;background:rgba(255,255,255,.08);padding:8px 18px;border-radius:30px}
+.intro h2{color:#fff;font-size:clamp(38px,4.2vw,62px);margin-bottom:26px}
+.intro p{margin-bottom:16px;max-width:600px}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;margin:30px 0 38px}
+.checks li{display:flex;gap:12px;align-items:flex-start;color:#fff;font-weight:600;font-size:16px;line-height:1.35}
+.checks li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--leaf) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat;margin-top:1px}
+.intro .btn-line{border-color:#fff;color:#fff}
+.intro .btn-line:hover{background:#fff;color:var(--ink)}
+
+/* ---------- services explorer ---------- */
+.services{padding:120px 0 110px;background:var(--mist)}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:56px}
+.sec-head h2{font-size:clamp(44px,5.2vw,78px);font-variation-settings:"wdth" 78}
+.sec-head p{max-width:440px;justify-self:end;color:#4b4e49}
+.explorer{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.svc-list{list-style:none;border-top:1px solid #cfd5cb}
+.svc-list button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #cfd5cb;padding:20px 6px;display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;font-family:var(--display);font-size:clamp(22px,2.2vw,30px);font-weight:600;color:#8a8f86;font-variation-settings:"wdth" 85;letter-spacing:-.01em;transition:color .25s, padding .3s}
+.svc-list button .dot{width:14px;height:14px;border-radius:50%;border:2px solid currentColor;flex:none;transition:.3s}
+.svc-list button:hover{color:var(--ink)}
+.svc-list button[aria-selected="true"]{color:var(--ink);padding-left:18px}
+.svc-list button[aria-selected="true"] .dot{background:var(--amber);border-color:var(--amber);transform:scale(1.3)}
+.stage{position:sticky;top:120px;background:#fff;border-radius:34px;overflow:hidden;box-shadow:0 40px 70px -45px rgba(30,40,20,.45)}
+.stage .media{aspect-ratio:16/10;position:relative;overflow:hidden;background:var(--ink)}
+.stage .media img{width:100%;height:100%;object-fit:cover;animation:zoomin 6s ease-out both}
+@keyframes zoomin{from{transform:scale(1.08)}to{transform:scale(1)}}
+.stage .illo{position:absolute;inset:0;display:grid;place-items:center;background:
+  radial-gradient(circle at 30% 30%, #ffd65c, var(--amber) 45%, var(--amber-deep));color:var(--ink)}
+.stage .illo svg{width:34%;height:auto;animation:floaty 5s ease-in-out infinite}
+.stage .illo::before,.stage .illo::after{content:"";position:absolute;border:2px solid rgba(0,0,0,.14);border-radius:50%;width:80%;height:46%;transform:rotate(-14deg)}
+.stage .illo::after{width:60%;height:30%;border-style:dashed}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.stage .txt{padding:34px 40px 40px}
+.stage h3{font-size:36px;margin-bottom:14px;font-variation-settings:"wdth" 80}
+.stage p{color:#4b4e49;max-width:560px}
+.stage .more{display:inline-flex;margin-top:24px;font-weight:700;color:var(--ink);border-bottom:2px solid var(--amber);padding-bottom:3px}
+.stage .more:hover{color:var(--leaf-deep)}
+.stage .fade{animation:fadein .45s both}
+
+/* ---------- quality ---------- */
+.quality{background:var(--amber);padding:120px 0;position:relative;overflow:hidden}
+.quality h2{font-size:clamp(54px,8vw,128px);font-variation-settings:"wdth" 72;letter-spacing:-.045em;line-height:.88;max-width:900px}
+.quality .spark{position:absolute;color:var(--ink);opacity:.9}
+.quality .s1{width:90px;right:9%;top:70px;animation:twinkle 4s ease-in-out infinite}
+.quality .s2{width:40px;right:22%;top:180px;color:var(--leaf-deep);animation:twinkle 3s .8s ease-in-out infinite}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);margin-top:80px;border-top:2px solid var(--ink)}
+.pillar{padding:34px 34px 0 0}
+.pillar + .pillar{padding-left:34px;border-left:2px solid var(--ink)}
+.pillar h3{font-size:32px;margin-bottom:14px;font-variation-settings:"wdth" 85}
+.pillar p{color:#2a2208;font-size:16.5px}
+
+/* ---------- badges marquee ---------- */
+.badges{padding:46px 0;border-bottom:1px solid var(--line);overflow:hidden;background:#fff}
+.marquee{display:flex;width:max-content;animation:slide 32s linear infinite}
+.badges:hover .marquee{animation-play-state:paused}
+.marquee .set{display:flex;align-items:center;gap:90px;padding-right:90px}
+.marquee img{height:58px;width:auto;object-fit:contain}
+.marquee img.tall{height:74px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- blog ---------- */
+.blog{padding:120px 0}
+.blog .sec-head{margin-bottom:44px}
+.blog-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,1fr);gap:26px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:18px;scrollbar-width:thin;scrollbar-color:var(--amber) var(--mist)}
+.post{scroll-snap-align:start;display:flex;flex-direction:column}
+.post .th{aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:var(--mist)}
+.post .th img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.post:hover .th img{transform:scale(1.05)}
+.post .meta{font-size:14px;color:#777b73;margin:18px 0 8px;display:flex;gap:12px;align-items:center}
+.post .meta .cat{color:var(--leaf-deep);font-weight:600}
+.post h3{font-size:25px;font-variation-settings:"wdth" 85;margin-bottom:8px}
+.post:hover h3{color:var(--leaf-deep)}
+.post p{font-size:15.5px;color:#585b55}
+
+/* ---------- CTA ---------- */
+.cta{padding:0 0 120px}
+.cta-box{position:relative;background:var(--ink);border-radius:40px;padding:80px 70px;overflow:hidden;display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center}
+.cta-box::before{content:"";position:absolute;width:820px;height:300px;border:12px solid var(--amber);border-radius:50%;right:-300px;top:52%;transform:rotate(-14deg);border-bottom-color:transparent;border-left-color:transparent;opacity:.9}
+.cta h2{color:#fff;font-size:clamp(40px,4.6vw,68px)}
+.cta .phone{display:block;font-family:var(--display);color:var(--amber);font-size:clamp(34px,3.6vw,52px);font-weight:700;margin-top:18px;font-variation-settings:"wdth" 80}
+.cta .phone:hover{color:#fff}
+.cta-side{position:relative;z-index:1;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.cta-side .btn{min-width:250px;justify-content:space-between}
+.cta-side .btn-line{border-color:#fff;color:#fff}
+.cta-side .btn-line:hover{background:#fff;color:var(--ink)}
+.social{display:flex;gap:10px;margin-top:20px}
+.social a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);color:#fff;transition:.2s}
+.social a:hover{background:var(--amber);color:var(--ink)}
+.social span{color:#b9bcb5;font-size:14px;align-self:center;margin-right:6px}
+
+/* ---------- footer ---------- */
+footer{background:#000;color:#b5b8b1;padding:90px 0 0;font-size:15.5px}
+.f-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr .8fr;gap:50px}
+footer .flogo{height:70px;width:auto;margin-bottom:22px}
+footer .tag{font-family:var(--display);color:#fff;font-size:26px;font-weight:300;margin-bottom:22px;font-variation-settings:"wdth" 90}
+footer h4{color:#fff;font:700 16px var(--body);margin-bottom:20px}
+footer ul{list-style:none;display:grid;gap:10px}
+footer a:hover{color:var(--amber)}
+footer address{font-style:normal;line-height:1.8}
+.f-bottom{margin-top:70px;border-top:1px solid #222;padding:26px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14.5px}
+.f-bottom a{color:#fff;font-weight:600}
+.f-bottom a:hover{color:var(--amber)}
+
+/* mobile sheet */
+.sheet{position:fixed;inset:0;background:#fff;z-index:80;padding:24px 28px;transform:translateX(100%);transition:transform .35s;overflow:auto;display:flex;flex-direction:column}
+.sheet.open{transform:none}
+.sheet .x{align-self:flex-end;background:none;border:0;font-size:34px;cursor:pointer}
+.sheet a{font-family:var(--display);font-size:32px;font-weight:600;color:var(--ink);padding:10px 0;border-bottom:1px solid var(--line)}
+
+@media (max-width:1060px){
+  nav.main{display:none}
+  .burger{display:block}
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .orbit{justify-self:center;max-width:520px}
+  .trio{grid-template-columns:1fr}
+  .trio a{border-right:0;border-bottom:1px solid var(--line)}
+  .intro-grid,.explorer,.sec-head,.cta-box{grid-template-columns:1fr}
+  .sec-head p{justify-self:start}
+  .stage{position:relative;top:0}
+  .pillars{grid-template-columns:1fr}
+  .pillar,.pillar + .pillar{padding:30px 0;border-left:0;border-bottom:2px solid var(--ink)}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .topbar ul li:not(.keep),.topbar .area{display:none}
+  .topbar .wrap{justify-content:center}
+  .trio a{padding:26px 0}
+  header.site .wrap{height:76px}
+  .brand img{height:50px}
+  .call-pill{padding:6px}
+  .call-pill b{display:none}
+  .checks{grid-template-columns:1fr}
+  .cta-box{padding:54px 28px}
+  .stage .txt{padding:26px}
+  .f-grid{grid-template-columns:1fr}
+  .intro,.services,.quality,.blog{padding:84px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}
+  .hero h1 .ln span{transform:none}
+  .ring .sweep{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="area">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg>
+      We Offer All Services to Edmonton and Surrounding Area
+    </div>
+    <ul>
+      <li class="keep"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg><a href="tel:7804624410">(780) 462-4410</a> | <a href="tel:7809757766">(780) 975-7766</a></li>
+      <li><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg><a href="mailto:info@sparklingclean.ca">info@sparklingclean.ca</a></li>
+    </ul>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a href="https://sparklingclean.ca/" class="brand" aria-label="Sparkling Clean Canada home"><img src="images/logo.png" alt="Sparkling Clean Canada"></a>
+    <nav class="main" aria-label="Main">
+      <a href="https://sparklingclean.ca/" class="on">Home</a>
+      <div class="dd">
+        <button aria-haspopup="true">About Us <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="menu">
+          <a href="https://sparklingclean.ca/about/">About Us</a>
+          <a href="https://sparklingclean.ca/about/compliments/">Compliments</a>
+        </div>
+      </div>
+      <div class="dd">
+        <button aria-haspopup="true">Services <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="menu">
+          <a href="https://sparklingclean.ca/services/covid-19-disinfection/">Covid-19 Disinfection</a>
+          <a href="https://sparklingclean.ca/services/commercial-cleaning-edmonton/">Commercial Cleaning</a>
+          <a href="https://sparklingclean.ca/services/healthcare-facilities/">Healthcare Facilities</a>
+          <a href="https://sparklingclean.ca/services/commercial-construction-clean-ups/">Construction Clean Ups</a>
+          <a href="https://sparklingclean.ca/services/window-cleaning/">Window Cleaning</a>
+          <a href="https://sparklingclean.ca/services/floor-cleaning-edmonton/">Floor Services</a>
+          <a href="https://sparklingclean.ca/services/carpet-cleaning-edmonton/">Carpet Cleaning</a>
+          <a href="https://sparklingclean.ca/services/quality-control/">Quality Control</a>
+          <a href="https://sparklingclean.ca/services/emergency-disaster-services/">Emergency Disaster Services</a>
+          <a href="https://sparklingclean.ca/services/green-cleaning/">Green Cleaning</a>
+        </div>
+      </div>
+      <a href="https://sparklingclean.ca/news/">Blog</a>
+      <a href="https://sparklingclean.ca/contact/">Contact Us</a>
+      <a href="tel:7804624410" class="call-pill"><span class="ic"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 013 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><b>780-462-4410</b></a>
+    </nav>
+    <button class="burger" aria-label="Open menu" onclick="document.querySelector('.sheet').classList.add('open')"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="sheet" role="dialog" aria-label="Menu">
+  <button class="x" aria-label="Close menu" onclick="this.parentElement.classList.remove('open')">&times;</button>
+  <a href="https://sparklingclean.ca/">Home</a>
+  <a href="https://sparklingclean.ca/about/">About Us</a>
+  <a href="https://sparklingclean.ca/services/">Services</a>
+  <a href="https://sparklingclean.ca/news/">Blog</a>
+  <a href="https://sparklingclean.ca/contact/">Contact Us</a>
+  <a href="tel:7804624410" style="color:var(--leaf-deep)">780-462-4410</a>
+</div>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="kicker"><i>✓</i>Commercial cleaning in Edmonton for over 25 years</span>
+        <h1><span class="ln"><span>Reliable</span></span><span class="ln"><span>cleaning services</span></span><span class="ln"><span>in Edmonton</span></span></h1>
+        <div class="motto">“We maintain your image.”</div>
+        <p class="lead">Sparkling Clean Canada offers professional, quality cleaning services to clients in Edmonton and surrounding area.</p>
+        <div class="btns">
+          <a href="https://sparklingclean.ca/services/" class="btn btn-dark">Our Services</a>
+          <a href="https://sparklingclean.ca/contact/" class="btn btn-line">Contact Us</a>
+        </div>
+      </div>
+      <div class="orbit" aria-hidden="true">
+        <div class="photo"><img src="images/commercial-lobby.jpg" alt=""></div>
+        <svg class="ring" viewBox="0 0 600 600">
+          <ellipse class="sweep2" cx="300" cy="300" rx="300" ry="215" transform="rotate(-14 300 300)"/>
+          <path class="sweep" d="M70 420 C 10 330, 60 190, 230 120 C 380 60, 560 90, 585 190"/>
+        </svg>
+        <svg class="star" viewBox="0 0 100 100" fill="currentColor"><path d="M50 0 C53 34 66 47 100 50 C66 53 53 66 50 100 C47 66 34 53 0 50 C34 47 47 34 50 0Z"/></svg>
+      </div>
+    </div>
+
+    <div class="trio">
+      <a href="https://sparklingclean.ca/services/commercial-cleaning/">
+        <span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 21v-3h4v3"/></svg></span>
+        <h3>Commercial / Office Cleaning <span class="arr">→</span></h3>
+        <p>High quality, dependable and affordable services in the Edmonton area.</p>
+      </a>
+      <a href="https://sparklingclean.ca/services/healthcare-facilities/">
+        <span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span>
+        <h3>Healthcare Facilities <span class="arr">→</span></h3>
+        <p>Specialized sanitation for the safety of your staff, patients and visitors.</p>
+      </a>
+      <a href="https://sparklingclean.ca/services/commercial-construction-clean-ups/">
+        <span class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18h18M5 18v-3a7 7 0 0114 0v3M12 8V5M9.5 9l-1-2.5M14.5 9l1-2.5"/></svg></span>
+        <h3>Construction Clean-ups <span class="arr">→</span></h3>
+        <p>A strong reputation for excellence in post construction cleaning.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap intro-grid">
+    <div class="years" aria-hidden="true">
+      <svg viewBox="0 0 500 400"><ellipse cx="250" cy="200" rx="235" ry="150" fill="none" stroke="#FDB515" stroke-width="10" stroke-linecap="round" stroke-dasharray="1100 300" transform="rotate(-14 250 200)"/><path d="M430 40 C432 62 440 70 462 72 C440 74 432 82 430 104 C428 82 420 74 398 72 C420 70 428 62 430 40Z" fill="#4FA800"/></svg>
+      <div class="num">25<sup>+</sup></div>
+      <div class="cap">Years in the business</div>
+    </div>
+    <div>
+      <h2>Interiors that gleam and invite clients in</h2>
+      <p>Commercial constructions such as offices, industrial buildings, hospitals, schools, retail outlets and condominiums need pristine, stringently hygienic interiors. Professional janitors are trained to provide the highest standards of cleaning, so you save time to focus on your business and clients.</p>
+      <p>We provide high-quality, reliable, responsible janitorial services to commercial clients in Edmonton, and help you maintain a spotless office or commercial building that looks impressive every day.</p>
+      <ul class="checks">
+        <li>Trained, customer-oriented staff</li>
+        <li>Rigorous background checks</li>
+        <li>The right tools and techniques</li>
+        <li>Carpets, floors, ceilings and every room between</li>
+        <li>Healthier, more productive workspaces</li>
+        <li>Schedules that work for you</li>
+      </ul>
+      <div class="btns">
+        <a href="https://sparklingclean.ca/about/" class="btn btn-amber">About Us</a>
+        <a href="tel:7804624410" class="btn btn-line">Call 780-462-4410</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Our services</h2>
+      <p>Sparkling Clean Canada offers professional, quality cleaning services to clients in Edmonton and surrounding area. Pick a service to see how we help.</p>
+    </div>
+    <div class="explorer">
+      <ul class="svc-list" role="tablist" aria-label="Services"></ul>
+      <div class="stage" role="tabpanel" aria-live="polite">
+        <div class="media"></div>
+        <div class="txt"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quality">
+  <svg class="spark s1" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><path d="M50 0 C53 34 66 47 100 50 C66 53 53 66 50 100 C47 66 34 53 0 50 C34 47 47 34 50 0Z"/></svg>
+  <svg class="spark s2" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><path d="M50 0 C53 34 66 47 100 50 C66 53 53 66 50 100 C47 66 34 53 0 50 C34 47 47 34 50 0Z"/></svg>
+  <div class="wrap">
+    <h2>Quality you can trust</h2>
+    <div class="pillars">
+      <div class="pillar">
+        <h3>Reliable cleaning</h3>
+        <p>Our high standard cleaning practice and customer service will exceed your expectations and leave your office Sparkling Clean every visit.</p>
+      </div>
+      <div class="pillar">
+        <h3>Dedicated</h3>
+        <p>A company is only as good as the work it performs. We are dedicated to meeting all the expectations of our clients, so that our reputation shines as much as the areas we clean.</p>
+      </div>
+      <div class="pillar">
+        <h3>Professional</h3>
+        <p>Being a professional cleaning service is more than cleaning well. It takes a professional image and excellent customer service, and that’s what the people of Edmonton get when they call on us.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="badges" aria-label="Memberships and certifications">
+  <div class="marquee">
+    <div class="set">
+      <img src="images/badge-bbb.png" alt="BBB Accredited Business, A+ rating">
+      <img src="images/badge-boma.png" alt="BOMA Edmonton">
+      <img src="images/badge-acsa.png" alt="Alberta Construction Safety Association">
+      <img src="images/badge-cor.png" class="tall" alt="Workplace Safety Certificate of Recognition">
+      <img src="images/badge-alcumus.png" alt="Alcumus ContractorCheck">
+    </div>
+    <div class="set" aria-hidden="true">
+      <img src="images/badge-bbb.png" alt="">
+      <img src="images/badge-boma.png" alt="">
+      <img src="images/badge-acsa.png" alt="">
+      <img src="images/badge-cor.png" class="tall" alt="">
+      <img src="images/badge-alcumus.png" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="blog">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>From the blog</h2>
+      <p><a href="https://sparklingclean.ca/news/" class="btn btn-line">View all posts</a></p>
+    </div>
+    <div class="blog-row">
+      <a class="post" href="https://sparklingclean.ca/scent-free-zone/">
+        <div class="th"><img src="images/blog-scent-free-zone.jpg" alt="Scent free guarantee seal"></div>
+        <div class="meta"><span class="cat">Sparkling Clean</span><span>December 7, 2018</span></div>
+        <h3>Scent Free Zone</h3>
+        <p>Today, if you were to poll most workspaces in North America, you may find that…</p>
+      </a>
+      <a class="post" href="https://sparklingclean.ca/the-office-mascot/">
+        <div class="th"><img src="images/blog-office-mascot.jpg" alt="Office reception desk"></div>
+        <div class="meta"><span class="cat">Sparkling Clean</span><span>November 23, 2018</span></div>
+        <h3>The Office Mascot</h3>
+        <p>It’s 8:15 AM and you pull into the parkade, set your coffee…</p>
+      </a>
+      <a class="post" href="https://sparklingclean.ca/jack-of-all-trades-master-of-none/">
+        <div class="th"><img src="images/blog-jack-of-all-trades.jpg" alt="Man with briefcase on an open road"></div>
+        <div class="meta"><span class="cat">Sparkling Clean</span><span>October 19, 2018</span></div>
+        <h3>Jack of All Trades, Master of None</h3>
+        <p>“I fear not the man who has practiced 10,000 kicks once, but I fear the…</p>
+      </a>
+      <a class="post" href="https://sparklingclean.ca/the-art-of-cleaning-green/">
+        <div class="th"><img src="images/green-cleaning.jpg" alt="Daisies in sunlight"></div>
+        <div class="meta"><span class="cat">Sparkling Clean</span><span>June 27, 2018</span></div>
+        <h3>The Art of Cleaning Green</h3>
+        <p>We have to look at our world today and understand that we, as humans DO…</p>
+      </a>
+      <a class="post" href="https://sparklingclean.ca/why-26-years-in-the-business-matters/">
+        <div class="th"><img src="images/window-cleaning.jpg" alt="Cleaner wiping a window"></div>
+        <div class="meta"><span class="cat">Sparkling Clean</span><span>June 27, 2018</span></div>
+        <h3>Why 26 Years in the Business Matters</h3>
+        <p>Typically a business will talk about experience, longevity, customer service and relations and those are…</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="cta-box">
+      <div style="position:relative;z-index:1">
+        <h2>Contact us today to get started</h2>
+        <a href="tel:7804624410" class="phone">780-462-4410</a>
+        <div class="social">
+          <span>Join us on social media</span>
+          <a href="https://www.facebook.com/SparklingCleanCanada/" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-5 2.2-5 5v2H7v4h2v8h4v-8h3l1-4h-4V9c0-.6.4-1 1-1z"/></svg></a>
+          <a href="https://www.twitter.com/SparklingCanada/" aria-label="Twitter"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.3l-7.2 8.2L22.3 21h-6.6l-5.2-6.8L4.5 21H1.2l7.7-8.8L.9 3h6.8l4.7 6.2L17.8 3zm-1.2 16h1.8L6.6 4.9H4.6L16.6 19z"/></svg></a>
+          <a href="https://www.instagram.com/SparklingCleanCanada/" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.youtube.com/channel/UCSvJIRESU052Yx1o-pjy2Pw" aria-label="YouTube"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 00-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 002 8.2 31 31 0 001.6 12 31 31 0 002 15.8a3 3 0 002.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 002.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15V9l5.2 3L10 15z"/></svg></a>
+          <a href="https://www.pinterest.ca/sparklingcleancanada/" aria-label="Pinterest"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-3.6 19.3c-.1-.8-.2-2 0-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.5 2.1-.8 3.3-.2 1 .5 1.8 1.5 1.8 1.8 0 3.1-1.9 3.1-4.6 0-2.4-1.7-4.1-4.2-4.1-2.9 0-4.5 2.1-4.5 4.4 0 .9.3 1.8.8 2.3.1.1.1.2.1.3l-.3 1.2c0 .2-.2.3-.4.2-1.3-.6-2.1-2.5-2.1-4 0-3.3 2.4-6.3 6.9-6.3 3.6 0 6.4 2.6 6.4 6 0 3.6-2.3 6.5-5.4 6.5-1.1 0-2.1-.6-2.4-1.2l-.7 2.5c-.2.9-.9 2.1-1.3 2.8A10 10 0 1012 2z"/></svg></a>
+        </div>
+      </div>
+      <div class="cta-side">
+        <a href="https://sparklingclean.ca/contact/" class="btn btn-amber">Contact Us <span>→</span></a>
+        <a href="https://sparklingclean.ca/about/compliments/" class="btn btn-line">Leave Us A Review <span>★</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <img src="images/logo-white.png" alt="Sparkling Clean Canada" class="flogo">
+        <p class="tag">“We maintain your image.”</p>
+        <address>4962 - 92 Avenue<br>Edmonton, AB T6B 2V4</address>
+      </div>
+      <div>
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="https://sparklingclean.ca/services/covid-19-disinfection/">Covid-19 Disinfection</a></li>
+          <li><a href="https://sparklingclean.ca/services/commercial-cleaning-edmonton/">Commercial/Office Cleaning</a></li>
+          <li><a href="https://sparklingclean.ca/services/healthcare-facilities/">Healthcare Facilities</a></li>
+          <li><a href="https://sparklingclean.ca/services/commercial-construction-clean-ups/">Construction Clean-ups</a></li>
+          <li><a href="https://sparklingclean.ca/services/window-cleaning/">Window Cleaning</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>&nbsp;</h4>
+        <ul>
+          <li><a href="https://sparklingclean.ca/services/floor-cleaning-edmonton/">Floor Services</a></li>
+          <li><a href="https://sparklingclean.ca/services/carpet-cleaning-edmonton/">Carpet Cleaning</a></li>
+          <li><a href="https://sparklingclean.ca/services/emergency-disaster-services/">Emergency Disaster Services</a></li>
+          <li><a href="https://sparklingclean.ca/services/green-cleaning/">Green Cleaning</a></li>
+          <li><a href="https://sparklingclean.ca/services/quality-control/">Quality Control</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Information</h4>
+        <ul>
+          <li><a href="tel:7804624410">(780) 462-4410</a></li>
+          <li><a href="tel:7809757766">(780) 975-7766</a></li>
+          <li><a href="mailto:info@sparklingclean.ca">info@sparklingclean.ca</a></li>
+        </ul>
+        <h4 style="margin-top:28px">About Us</h4>
+        <ul>
+          <li><a href="https://sparklingclean.ca/about/">Our Company</a></li>
+          <li><a href="https://sparklingclean.ca/about/">Our Mission, Vision &amp; Values</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 Sparkling Clean Canada. All Rights Reserved.</span>
+      <span>Design by <a href="https://cleaningdigital.ca/" target="_blank" rel="noopener">Cleaning Digital.</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+const I = {
+  health:'<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><rect x="14" y="14" width="92" height="92" rx="24"/><path d="M60 36v48M36 60h48" stroke-width="12" stroke-linecap="round"/></svg>',
+  build:'<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 88h96M22 88V74a38 38 0 0176 0v14"/><path d="M50 36V22h20v14M42 40l-6-12M78 40l6-12"/></svg>',
+  floor:'<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M82 12L60 66"/><ellipse cx="54" cy="84" rx="38" ry="12"/><path d="M16 84v8c0 7 17 12 38 12s38-5 38-12v-8"/><path d="M96 30l4-8 4 8 8 4-8 4-4 8-4-8-8-4z" fill="currentColor"/></svg>',
+  carpet:'<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="20" width="84" height="80" rx="6"/><path d="M18 32h84M18 88h84M30 60l10-10 10 10 10-10 10 10 10-10 10 10M30 74l10-10 10 10 10-10 10 10 10-10 10 10"/></svg>',
+  qc:'<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="24" y="18" width="72" height="90" rx="8"/><path d="M46 12h28v14H46z"/><path d="M40 52l8 8 14-14M40 82l8 8 14-14M70 54h14M70 84h14"/></svg>',
+  emergency:'<svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M40 106c-16-8-22-26-14-42 4 8 10 10 10 10-4-20 10-36 22-44 0 14 8 22 14 30 4-6 4-12 4-12 12 12 16 30 6 46-4 6-10 10-16 12"/><path d="M72 64c0 0 18 22 18 34a18 18 0 01-36 0c0-12 18-34 18-34z" fill="#fff" fill-opacity=".35"/></svg>'
+};
+const S = [
+  {n:'Commercial/Office Cleaning', img:'images/commercial-lobby.jpg', u:'https://sparklingclean.ca/services/commercial-cleaning/',
+   d:'Sparkling Clean Canada has been in business for over 25 years doing commercial/office cleaning in the Edmonton area offering high quality, dependable and affordable services.'},
+  {n:'Healthcare Facilities', ic:'health', u:'https://sparklingclean.ca/services/healthcare-facilities/',
+   d:'Clinical facilities like surgical and medical centers require specialized sanitation to ensure the safety of your staff, patients and visitors.'},
+  {n:'Construction Clean-ups', ic:'build', u:'https://sparklingclean.ca/services/commercial-construction-clean-ups/',
+   d:'Sparkling Clean Canada has built a strong reputation in the industry for our excellence as a post construction cleaning company.'},
+  {n:'Window Cleaning', img:'images/window-cleaning.jpg', u:'https://sparklingclean.ca/services/window-cleaning/',
+   d:'Sparkling Clean Canada offers window cleaning to give your establishment a great impression. We can handle all sizes of job up to 2 storey buildings.'},
+  {n:'Floor Services', ic:'floor', u:'https://sparklingclean.ca/services/floor-services/',
+   d:'Let Sparkling Clean Canada keep that fresh and clean look to your office year round with a maintenance program that suits your office needs.'},
+  {n:'Carpet Cleaning', ic:'carpet', u:'https://sparklingclean.ca/services/carpet-cleaning/',
+   d:'A carpet cleaning service that covers all types of carpeting. We use low moisture methods and hot water extraction to remove dirt, grime and stains, from corner cubicles to high traffic hallways.'},
+  {n:'Quality Control', ic:'qc', u:'https://sparklingclean.ca/services/quality-control/',
+   d:'Sparkling Clean Canada has one of the most stringent and rigorous quality programs in the industry to ensure that its clients receive the highest quality of service.'},
+  {n:'Emergency Disaster Services', ic:'emergency', u:'https://sparklingclean.ca/services/emergency-disaster-services/',
+   d:'We have the expertise and the experience in managing all types of emergencies, including fire and flood events.'},
+  {n:'Green Cleaning', img:'images/green-cleaning.jpg', u:'https://sparklingclean.ca/services/green-cleaning/',
+   d:'We stay current on the most state-of-the-art, cost effective, energy efficient and environmentally friendly cleaning products and methods to meet our client’s needs and desires.'}
+];
+const list=document.querySelector('.svc-list'), media=document.querySelector('.stage .media'), txt=document.querySelector('.stage .txt');
+S.forEach((s,i)=>{
+  const li=document.createElement('li');
+  li.innerHTML=`<button role="tab" id="t${i}" aria-selected="false">${s.n}<span class="dot"></span></button>`;
+  li.firstChild.addEventListener('click',()=>show(i));
+  li.firstChild.addEventListener('mouseenter',()=>{ if(matchMedia('(hover:hover)').matches) show(i); });
+  list.appendChild(li);
+});
+function show(i){
+  const s=S[i];
+  list.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+  if(media.dataset.i==i) return; media.dataset.i=i;
+  media.innerHTML = s.img ? `<img src="${s.img}" alt="${s.n}">` : `<div class="illo">${I[s.ic]}</div>`;
+  txt.innerHTML=`<div class="fade"><h3>${s.n}</h3><p>${s.d}</p><a class="more" href="${s.u}">Learn more about ${s.n.toLowerCase()}</a></div>`;
+}
+show(0);
+list.addEventListener('keydown',e=>{
+  const cur=[...list.querySelectorAll('button')].findIndex(b=>b.getAttribute('aria-selected')==='true');
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const n=(cur+(e.key==='ArrowDown'?1:-1)+S.length)%S.length;show(n);document.getElementById('t'+n).focus();}
+});
+</script>
+</body>
+</html>
